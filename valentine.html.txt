@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Be My Valentine 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(#ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    h1 { color: #ff4d6d; }
+    button {
+      margin: 10px;
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+    .yes { background: #ff4d6d; color: white; }
+    .absolutely { background: #ff85a1; color: white; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Noku 💖</h1>
+    <p>Will you be my Valentine? 🌹</p>
+    <button class="yes" onclick="alert('YAY 💕 I knew it!')">YES 💗</button>
+    <button class="absolutely" onclick="alert('ABSOLUTELY 😍 I’m so happy!')">ABSOLUTELY ❤️</button>
+    <p>– Tkay ✨</p>
+  </div>
+</body>
+</html>
